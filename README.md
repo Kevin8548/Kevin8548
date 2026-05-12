@@ -1,72 +1,62 @@
-<!--
-  ██╗  ██╗███████╗██╗   ██╗██╗███╗   ██╗ █████╗  █████╗ ███████╗ ██╗  ██╗ █████╗
-  ██║ ██╔╝██╔════╝██║   ██║██║████╗  ██║██╔══██╗██╔══██╗╚════██║ ██║  ██║██╔══██╗
-  █████╔╝ █████╗  ██║   ██║██║██╔██╗ ██║╚█████╔╝╚██████║    ██╔╝ ███████║╚█████╔╝
-  ██╔═██╗ ██╔══╝  ╚██╗ ██╔╝██║██║╚██╗██║██╔══██╗ ╚═══██║   ██╔╝  ╚════██║██╔══██╗
-  ██║  ██╗███████╗ ╚████╔╝ ██║██║ ╚████║╚█████╔╝ █████╔╝   ██║        ██║╚█████╔╝
-  ╚═╝  ╚═╝╚══════╝  ╚═══╝  ╚═╝╚═╝  ╚═══╝ ╚════╝  ╚════╝    ╚═╝        ╚═╝ ╚════╝
--->
+<!-- ░▒▓ KEVIN8548 — NIGHT CITY DEVELOPER ▓▒░ -->
 
 <div align="center">
 
-<!-- ANIMATED BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d0010,50:2d0040,100:ff2d78&height=200&section=header&text=Kevin8548&fontSize=70&fontColor=ff2d78&animation=fadeIn&fontAlignY=55&desc=◈%20Full%20Stack%20%7C%20Mobile%20Dev%20◈&descAlignY=75&descSize=18&descColor=c77dff&stroke=ff2d78&strokeWidth=2" width="100%"/>
+<!-- ══════════════════════════════════════════ -->
+<!--              HEADER BANNER                -->
+<!-- ══════════════════════════════════════════ -->
 
-<!-- TYPING ANIMATION -->
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,30:0d0010,60:1a0030,100:ff2d78&height=220&section=header&text=KEVIN8548&fontSize=85&fontColor=ff2d78&animation=fadeIn&fontAlignY=52&desc=◤%20NIGHT%20CITY%20DEVELOPER%20◢&descAlignY=73&descSize=20&descColor=c77dff&stroke=ff2d78&strokeWidth=1.5" width="100%"/>
+
+<!-- GLITCH TYPING -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=22&duration=3000&pause=800&color=FF2D78&center=true&vCenter=true&width=600&lines=_+Building+the+future%2C+one+commit+at+a+time;_+Frontend+%7C+Backend+%7C+Mobile;_+Code+is+poetry+in+a+neon+city;_+%2F%2F+TODO%3A+sleep()" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=20&duration=2500&pause=600&color=FF2D78&center=true&vCenter=true&width=700&lines=%3E+SYSTEM+ONLINE...+JACKING+IN+TO+NIGHT+CITY;%3E+Full+Stack+%7C+Backend+%7C+Mobile+Developer;%3E+Escribiendo+c%C3%B3digo+que+rompe+pantallas;%3E+%2F%2F+El+futuro+no+se+espera%2C+se+construye;%3E+Flutter+%7C+Python+%7C+JavaScript+%7C+Node.js;%3E+WARNING%3A+High+voltage+code+detected+%E2%9A%A1" alt="Typing SVG" />
 </a>
-
-<br/>
-
-<!-- GLOWING DIVIDER -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
 </div>
 
 <br/>
 
-<!-- BIO SECTION -->
-<table>
+<!-- NEON LINE GIF -->
+<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%"/>
+
+<br/>
+
+<!-- ══════════════════════════════════════════ -->
+<!--              ABOUT ME + GIF               -->
+<!-- ══════════════════════════════════════════ -->
+
+<table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="55%" valign="top">
 
-## `> whoami`
-
-```bash
-$ cat /sys/user/Kevin8548.cfg
-
-  NAME     : Kevin8548
-  ROLE     : Full Stack + Mobile Dev
-  STATUS   : [██████████] ONLINE
-  LOCATION : 🌐 MX
-  MISSION  : Crear experiencias digitales
-             que rompan la pantalla.
+```
+╔══════════════════════════════════════╗
+║     ░▒▓  /sys/user/K3VIN  ▓▒░       ║
+╠══════════════════════════════════════╣
+║                                      ║
+║  ALIAS    ░  Kevin8548               ║
+║  CLASS    ░  Full Stack + Mobile     ║
+║  ORIGIN   ░  México 🇲🇽             ║
+║  STATUS   ░  [██████████] ONLINE ✓   ║
+║  XP LVL   ░  ▓▓▓▓▓▓▓░░░  RISING     ║
+║                                      ║
+║  SKILLS DETECTED:                    ║
+║  ├─ 🌐 Frontend Engineering          ║
+║  ├─ ⚙️  Backend Systems              ║
+║  └─ 📱 Mobile Apps                   ║
+║                                      ║
+║  DIRECTIVE: Construir el futuro,     ║
+║             un commit a la vez.      ║
+╚══════════════════════════════════════╝
 ```
 
-> *"El código que escribo hoy,*  
-> *construye el mundo de mañana."*
+> **`"En un mundo de código, sé el glitch."`**
 
 </td>
-<td width="50%" valign="top">
+<td width="45%" align="center" valign="middle">
 
-## `> system.scan()`
-
-```python
-class Kevin8548:
-    def __init__(self):
-        self.frontend  = ["HTML", "CSS", "JavaScript"]
-        self.backend   = ["Python", "Node.js"]
-        self.mobile    = ["Flutter", "React Native"]
-        self.tools     = ["Git", "VS Code", "Figma"]
-        self.learning  = ["TypeScript", "Docker"]
-        self.mode      = "🔥 building in dark mode"
-
-    def coffee_to_code(self):
-        while True:
-            self.drink(☕)
-            self.commit(🚀)
-```
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="320" alt="Cyberpunk coding gif"/>
 
 </td>
 </tr>
@@ -74,95 +64,210 @@ class Kevin8548:
 
 <br/>
 
-<!-- STATS SECTION -->
-<div align="center">
+<!-- ══════════════════════════════════════════ -->
+<!--              CODE CLASS BIO               -->
+<!-- ══════════════════════════════════════════ -->
 
-## `> stats --verbose`
+```python
+# ░▒▓ IDENTITY SCAN — NIGHT CITY NETRUNNER ▓▒░
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0010,100:1a0030&height=3&section=header" width="100%"/>
+class Kevin8548:
+    def __init__(self):
+        self.alias      = "Kevin8548"
+        self.location   = "México 🌆"
+        self.frontend   = ["HTML5", "CSS3", "JavaScript"]
+        self.backend    = ["Python", "Node.js"]
+        self.mobile     = ["Flutter", "React Native"]
+        self.tools      = ["Git", "GitHub", "VS Code"]
+        self.learning   = ["TypeScript", "Docker", "FastAPI"]
+        self.coffee     = float("inf")  # ☕ never runs out
+
+    def current_mission(self) -> str:
+        return "Diseñar experiencias digitales que quiebren la Matrix 🔴"
+
+    def neural_link(self) -> dict:
+        return {
+            "github"  : "github.com/Kevin8548",
+            "email"   : "kevinarroyolopez231@gmail.com",
+            "linkedin": "linkedin.com/in/kevin-arroyo-lópez",
+        }
+
+    def greet(self):
+        while self.coffee > 0:
+            print(">>> Committing to the neon future... ⚡")
+```
 
 <br/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Kevin8548&show_icons=true&theme=radical&hide_border=true&bg_color=0d0010&title_color=ff2d78&icon_color=c77dff&text_color=ffffff&ring_color=ff2d78&border_radius=10"/>
+<!-- ══════════════════════════════════════════ -->
+<!--              GITHUB STATS                 -->
+<!-- ══════════════════════════════════════════ -->
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kevin8548&layout=compact&theme=radical&hide_border=true&bg_color=0d0010&title_color=ff2d78&text_color=ffffff&border_radius=10&langs_count=8"/>
+<div align="center">
+
+```
+▓▓▓░░░░░░░░░░░░░░░░ ◤ STATS.EXE ◢ ░░░░░░░░░░░░░░░░░▓▓▓
+```
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=Kevin8548&show_icons=true&theme=radical&hide_border=true&bg_color=0d0010&title_color=ff2d78&icon_color=c77dff&text_color=e0e0e0&ring_color=ff2d78&border_radius=8&include_all_commits=true&count_private=true" height="175"/>
+&nbsp;
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kevin8548&layout=compact&hide_border=true&bg_color=0d0010&title_color=ff2d78&text_color=e0e0e0&border_radius=8&langs_count=8" height="175"/>
 
 <br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=Kevin8548&theme=radical&hide_border=true&background=0D0010&ring=FF2D78&fire=FF2D78&currStreakLabel=C77DFF&sideLabels=C77DFF&dates=888888&border_radius=10" alt="GitHub Streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com?user=Kevin8548&theme=radical&hide_border=true&background=0D0010&ring=FF2D78&fire=FF2D78&currStreakLabel=C77DFF&sideLabels=C77DFF&dates=888888&border_radius=8" width="60%"/>
 
 <br/><br/>
 
-<!-- ACTIVITY GRAPH -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Kevin8548&bg_color=0d0010&color=c77dff&line=ff2d78&point=ffffff&area=true&area_color=2d0040&hide_border=true&radius=10" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Kevin8548&bg_color=0d0010&color=c77dff&line=ff2d78&point=ffffff&area=true&area_color=2d0040&hide_border=true&radius=8&custom_title=%E2%97%A4%20ACTIVITY%20GRID%20%E2%97%A2" width="100%"/>
 
 </div>
 
 <br/>
 
-<!-- TECH STACK -->
+<!-- ══════════════════════════════════════════ -->
+<!--           SNAKE CONTRIBUTION GRID         -->
+<!-- ══════════════════════════════════════════ -->
+
 <div align="center">
 
-## `> tech.stack --list`
+```
+▓▓▓░░░░░░░░░░░░ ◤ CONTRIBUTION GRID ◢ ░░░░░░░░░░░░▓▓▓
+```
 
-<!-- FRONTEND -->
-**◈ FRONTEND**
-
-![HTML5](https://img.shields.io/badge/HTML5-ff2d78?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-c77dff?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-ff2d78?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-c77dff?style=for-the-badge&logo=react&logoColor=white)
-
-<!-- BACKEND -->
-**◈ BACKEND**
-
-![Python](https://img.shields.io/badge/Python-ff2d78?style=for-the-badge&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-c77dff?style=for-the-badge&logo=node.js&logoColor=white)
-
-<!-- MOBILE -->
-**◈ MOBILE**
-
-![Flutter](https://img.shields.io/badge/Flutter-ff2d78?style=for-the-badge&logo=flutter&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-c77dff?style=for-the-badge&logo=react&logoColor=white)
-
-<!-- TOOLS -->
-**◈ TOOLS**
-
-![Git](https://img.shields.io/badge/Git-ff2d78?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-c77dff?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-ff2d78?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-c77dff?style=for-the-badge&logo=figma&logoColor=white)
+<img src="https://raw.githubusercontent.com/Kevin8548/Kevin8548/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="100%"/>
 
 </div>
 
 <br/>
 
-<!-- CONTACT -->
+<!-- ══════════════════════════════════════════ -->
+<!--              TECH STACK                   -->
+<!-- ══════════════════════════════════════════ -->
+
 <div align="center">
 
-## `> connect --protocol=social`
+```
+▓▓▓░░░░░░░░░░░░░ ◤ TECH.IMPLANTS ◢ ░░░░░░░░░░░░░░░▓▓▓
+```
+
+<br/>
+
+<img src="https://img.shields.io/badge/◈_FRONTEND-ff2d78?style=for-the-badge&labelColor=0d0010&color=ff2d78"/>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark&perline=6"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/◈_BACKEND-c77dff?style=for-the-badge&labelColor=0d0010&color=c77dff"/>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=python,nodejs&theme=dark&perline=6"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/◈_MOBILE-ff2d78?style=for-the-badge&labelColor=0d0010&color=ff2d78"/>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=flutter,react&theme=dark&perline=6"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/◈_TOOLS-c77dff?style=for-the-badge&labelColor=0d0010&color=c77dff"/>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark&perline=6"/>
+
+</div>
+
+<br/>
+
+<!-- ══════════════════════════════════════════ -->
+<!--           CYBERPUNK CITY GIF              -->
+<!-- ══════════════════════════════════════════ -->
+
+<div align="center">
+<img src="https://media.giphy.com/media/RbDKaczqWovIugyJmW/giphy.gif" width="480" alt="cyberpunk city gif"/>
+</div>
+
+<br/>
+
+<!-- ══════════════════════════════════════════ -->
+<!--              TROPHIES                     -->
+<!-- ══════════════════════════════════════════ -->
+
+<div align="center">
+
+```
+▓▓▓░░░░░░░░░░░░░░░ ◤ ACHIEVEMENTS ◢ ░░░░░░░░░░░░░░░░▓▓▓
+```
+
+<img src="https://github-profile-trophy.vercel.app/?username=Kevin8548&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" width="100%"/>
+
+</div>
+
+<br/>
+
+<!-- ══════════════════════════════════════════ -->
+<!--              CONTACT SECTION              -->
+<!-- ══════════════════════════════════════════ -->
+
+<div align="center">
+
+```
+▓▓▓░░░░░░░░░░░ ◤ NEURAL.LINK — CONNECT ◢ ░░░░░░░░░░░▓▓▓
+```
+
+<br/>
 
 <a href="https://github.com/Kevin8548">
-  <img src="https://img.shields.io/badge/GitHub-Kevin8548-ff2d78?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/⚡_GITHUB-Kevin8548-ff2d78?style=for-the-badge&logo=github&logoColor=white&labelColor=0d0010"/>
 </a>
-
-<!-- Agrega tus links reales aquí -->
-<a href="mailto:TU_EMAIL@gmail.com">
-  <img src="https://img.shields.io/badge/Email-contact-c77dff?style=for-the-badge&logo=gmail&logoColor=white"/>
+&nbsp;
+<a href="mailto:kevinarroyolopez231@gmail.com">
+  <img src="https://img.shields.io/badge/📡_EMAIL-kevinarroyolopez231-c77dff?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d0010"/>
 </a>
-
-<a href="https://linkedin.com/in/TU_LINKEDIN">
-  <img src="https://img.shields.io/badge/LinkedIn-connect-ff2d78?style=for-the-badge&logo=linkedin&logoColor=white"/>
+&nbsp;
+<a href="https://www.linkedin.com/in/kevin-arroyo-l%C3%B3pez-00651a337/">
+  <img src="https://img.shields.io/badge/🔗_LINKEDIN-Kevin_Arroyo-ff2d78?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d0010"/>
 </a>
 
 <br/><br/>
 
-<!-- VISITOR COUNTER -->
-<img src="https://komarev.com/ghpvc/?username=Kevin8548&color=ff2d78&style=for-the-badge&label=VISITORS"/>
-
-<br/><br/>
-
-<!-- FOOTER BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:ff2d78,50:2d0040,100:0d0010&height=120&section=footer&text=◈%20Keep%20Building%20◈&fontSize=28&fontColor=c77dff&animation=fadeIn&fontAlignY=55" width="100%"/>
+<img src="https://komarev.com/ghpvc/?username=Kevin8548&color=ff2d78&style=for-the-badge&label=◤+VISITORS+◢"/>
 
 </div>
+
+<br/>
+
+<!-- NEON LINE GIF -->
+<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%"/>
+
+<!-- ══════════════════════════════════════════ -->
+<!--              FOOTER                       -->
+<!-- ══════════════════════════════════════════ -->
+
+<div align="center">
+
+```
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║      ◤ KEVIN8548 · NIGHT CITY DEV · ALWAYS BUILDING ◢       ║
+║                                                              ║
+║          "El futuro no se espera, se construye."             ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+```
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:ff2d78,40:1a0030,100:000000&height=130&section=footer&text=◤%20JACK%20OUT%20◢&fontSize=32&fontColor=c77dff&animation=fadeIn&fontAlignY=55" width="100%"/>
+
+<!-- ░▒▓ END TRANSMISSION ▓▒░ -->
